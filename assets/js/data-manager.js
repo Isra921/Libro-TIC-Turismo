@@ -120,7 +120,7 @@ const DataManager = {
             "lema": "Fundamentos de las TIC, comunicación digital, plataformas virtuales y tecnologías especializadas para el sector turístico.",
             "duracion_horas": 24.0,
             "introduccion": [
-                "Las Tecnologías de la Información y la Comunicación (TIC) constituyen la columna vertebral de la modernización, distribución y comercialización de los servicios turísticos a nivel global.",
+                "Las tecnologías de la información y la comunicación (TIC) constituyen la columna vertebral de la modernización, distribución y comercialización de los servicios turísticos a nivel global.",
                 "A lo largo de esta primera unidad temática se abordan los conceptos esenciales de las TIC, el funcionamiento de Internet y los motores de búsqueda, las dinámicas de comunicación sincrónica y asincrónica, los espacios virtuales colaborativos y las plataformas esenciales del ecosistema turístico tales como sistemas de punto de venta (POS), sistemas de distribución global (GDS) y sistemas ERP."
             ],
             "temas": [
@@ -128,8 +128,8 @@ const DataManager = {
                 { "numero": "1.2", "nombre": "Principales tecnologías de la información y la comunicación", "sintesis": "Correo electrónico, arquitectura de Internet y World Wide Web, navegadores web, buscadores y metabuscadores.", "url": "unidades/unidad-01/temas/tema-01-02.html" },
                 { "numero": "1.3", "nombre": "Las TIC en el ámbito laboral", "sintesis": "Impacto en las organizaciones turísticas, principales aportaciones, automatización y competitividad empresarial.", "url": "unidades/unidad-01/temas/tema-01-03.html" },
                 { "numero": "1.4", "nombre": "La comunicación digital", "sintesis": "Impacto y aplicaciones de la comunicación digital en el sector turístico mediante chats, foros y blogs.", "url": "unidades/unidad-01/temas/tema-01-04.html" },
-                { "numero": "1.5", "nombre": "Tecnologías utilizadas en el turismo", "sintesis": "Puntos de venta (POS), Sistemas de Distribución Global (GDS) y Planificación de Recursos Empresariales (ERP).", "url": "unidades/unidad-01/temas/tema-01-05.html" },
-                { "numero": "1.6", "nombre": "Espacios virtuales de trabajo", "sintesis": "Wikis, comunidades virtuales, Ambientes Virtuales de Aprendizaje (AVA), teoría de páginas web y herramientas en línea.", "url": "unidades/unidad-01/temas/tema-01-06.html" }
+                { "numero": "1.5", "nombre": "Tecnologías utilizadas en el turismo", "sintesis": "Puntos de venta (POS), sistemas de distribución global (GDS) y planificación de recursos empresariales (ERP).", "url": "unidades/unidad-01/temas/tema-01-05.html" },
+                { "numero": "1.6", "nombre": "Espacios virtuales de trabajo", "sintesis": "Wikis, comunidades virtuales, ambientes virtuales de aprendizaje (AVA), teoría de páginas web y herramientas en línea.", "url": "unidades/unidad-01/temas/tema-01-06.html" }
             ]
         },
         'assets/data/unidades/unidad-02.json': {

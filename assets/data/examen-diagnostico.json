@@ -19,7 +19,7 @@
       "obligatoria": true,
       "opciones": [
         { "id": "a", "texto": "Técnicas de Información Contable, útiles solo para arqueos de caja en hoteles." },
-        { "id": "b", "texto": "Tecnologías de la Información y la Comunicación, que facilitan la gestión, distribución y comercialización de servicios turísticos." },
+        { "id": "b", "texto": "Tecnologías de la información y la comunicación, que facilitan la gestión, distribución y comercialización de servicios turísticos." },
         { "id": "c", "texto": "Transportación Internacional y Comercial, referida exclusivamente a aerolíneas." },
         { "id": "d", "texto": "Tratamiento de Imágenes Computarizadas para folletos impresos." }
       ],
@@ -43,7 +43,7 @@
       "id": "diag-tic-03",
       "numero": 3,
       "tipo": "opcion-multiple",
-      "enunciado": "¿Qué es un Sistema de Distribución Global (GDS) en la industria turística?",
+      "enunciado": "¿Qué es un sistema de distribución global (GDS) en la industria turística?",
       "obligatoria": true,
       "opciones": [
         { "id": "a", "texto": "Una red computarizada que permite a las agencias de viajes acceder a reservas de vuelos, hoteles y autos en tiempo real a nivel mundial (ej. Amadeus, Sabre)." },
@@ -141,7 +141,7 @@
       "id": "diag-tic-10",
       "numero": 10,
       "tipo": "opcion-multiple",
-      "enunciado": "¿Qué es un Punto de Venta (POS) en un hotel o restaurante?",
+      "enunciado": "¿Qué es un punto de venta (POS) en un hotel o restaurante?",
       "obligatoria": true,
       "opciones": [
         { "id": "a", "texto": "El sistema informático y hardware mediante el cual se registran pedidos, cobranzas, comandas y emisión de comprobantes fiscales." },

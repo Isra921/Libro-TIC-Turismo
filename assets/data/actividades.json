@@ -1,12 +1,12 @@
 {
-  "titulo": "Actividades de Aprendizaje",
+  "titulo": "Actividades de aprendizaje",
   "boton_cerrar": "Cerrar ventana",
   "secciones": [
     {
       "id": "unidad-01",
       "pestana": "Unidad 1",
       "titulo": "Unidad 1: Las TIC",
-      "descripcion": "Fundamentos de las Tecnologías de la Información y la Comunicación, infraestructura de conectividad, entornos colaborativos y sistemas turísticos especializados.",
+      "descripcion": "Fundamentos de las tecnologías de la información y la comunicación, infraestructura de conectividad, entornos colaborativos y sistemas turísticos especializados.",
       "nota": "Domina los fundamentos de Internet, comunicación sincrónica/asincrónica y las plataformas operativas clave del turismo (POS, GDS, ERP).",
       "items": [
         {
@@ -50,7 +50,7 @@
           "reactivos": "10 reactivos al azar",
           "tiempo": "10 min",
           "titulo": "Actividad 1.5: Tecnologías utilizadas en el turismo",
-          "descripcion": "Identifica las funciones, diferencias y sinergias operativas entre Puntos de Venta (POS), Sistemas de Distribución Global (GDS) y plataformas ERP.",
+          "descripcion": "Identifica las funciones, diferencias y sinergias operativas entre puntos de venta (POS), sistemas de distribución global (GDS) y plataformas ERP.",
           "url": "unidades/unidad-01/actividades/actividad-1-5.html",
           "icono": "fa-server"
         },
@@ -59,15 +59,15 @@
           "reactivos": "10 reactivos al azar",
           "tiempo": "10 min",
           "titulo": "Actividad 1.6: Espacios virtuales de trabajo",
-          "descripcion": "Examina wikis, comunidades virtuales, Ambientes Virtuales de Aprendizaje (AVA) y herramientas en línea para colaboración turística.",
+          "descripcion": "Examina wikis, comunidades virtuales, ambientes virtuales de aprendizaje (AVA) y herramientas en línea para colaboración turística.",
           "url": "unidades/unidad-01/actividades/actividad-1-6.html",
           "icono": "fa-users"
         },
         {
-          "tag": "Evaluación Integradora",
+          "tag": "Evaluación integradora",
           "reactivos": "Simulador interactivo + 4 Fases",
           "tiempo": "30 min",
-          "titulo": "Simulador y Caso: Agencia 'Turismo México Global'",
+          "titulo": "Simulador y caso: Agencia \"Turismo México Global\"",
           "descripcion": "Diagnóstico de infraestructura tecnológica, selección de canales de comunicación, auditoría de POS/GDS/ERP y dictamen estratégico de ciberseguridad.",
           "url": "unidades/unidad-01/actividades/actividad-final.html",
           "icono": "fa-flask",
@@ -110,10 +110,10 @@
           "icono": "fa-globe"
         },
         {
-          "tag": "Evaluación Integradora",
+          "tag": "Evaluación integradora",
           "reactivos": "4 Cuestionarios y Estudio de Caso",
           "tiempo": "25 min",
-          "titulo": "Evaluación Formativa y Estudio de Caso: Trajineras de Xochimilco",
+          "titulo": "Evaluación formativa y estudio de caso: Trajineras de Xochimilco",
           "descripcion": "Evaluación conceptual, relación de utilerías, verdadero/falso y análisis práctico de edición audiovisual turística.",
           "url": "unidades/unidad-02/actividades/actividad-final.html",
           "icono": "fa-clipboard-check",
@@ -160,7 +160,7 @@
           "reactivos": "8 reactivos al azar",
           "tiempo": "12 min",
           "titulo": "Actividad 3.4: Funciones de Excel",
-          "descripcion": "Aplica funciones estadísticas, matemáticas, trigonométricas, financieras, de texto, lógicas, de fecha y hora y anidadas con los datos de una agencia de viajes.",
+          "descripcion": "Aplica funciones estadísticas, matemáticas, trigonométricas, financieras, de texto, lógicas, de fecha y hora, y anidadas con los datos de una agencia de viajes.",
           "url": "unidades/unidad-03/actividades/actividad-3-4.html",
           "icono": "fa-function"
         },
@@ -192,10 +192,10 @@
           "icono": "fa-print"
         },
         {
-          "tag": "Simulador Integrador",
+          "tag": "Simulador integrador",
           "reactivos": "Simulador interactivo + 4 Fases",
           "tiempo": "35 min",
-          "titulo": "Simulador y Caso: Administración de una Agencia de Viajes",
+          "titulo": "Simulador y caso: Administración de una agencia de viajes",
           "descripcion": "Gestión financiera y analítica en Excel: base de reservaciones, fórmulas con referencias fijas, modelado de funciones y reporte ejecutivo de ventas.",
           "url": "unidades/unidad-03/actividades/actividad-final.html",
           "icono": "fa-file-excel",

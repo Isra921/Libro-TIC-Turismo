@@ -501,6 +501,85 @@ a.a-side-item:hover { background: var(--primary-soft); color: var(--text-light);
 .a-side-item.is-pending i { color: inherit; }
 .a-side-item__lock { margin-left: auto; font-size: .68rem; opacity: .7; }
 
+
+/* ---------- Tarjeta "Antes de empezar" (destacada al inicio) ---------- */
+.a-card--before {
+  background: linear-gradient(135deg,
+    color-mix(in srgb, var(--surface) 80%, var(--bg-main)),
+    color-mix(in srgb, var(--bg-section) 90%, var(--bg-main))
+  );
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--u-card-border));
+  border-left: 5px solid var(--accent);
+  border-radius: var(--u-radius-card);
+  padding: clamp(16px, 2.5vw, 22px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  animation: u-rise .5s var(--u-ease) both;
+}
+
+.a-card--before .a-card__title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+.a-card--before .a-card__title i {
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.a-before__text {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.a-before__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.a-before__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  background: color-mix(in srgb, var(--primary) 18%, transparent);
+  border: 1px solid color-mix(in srgb, var(--primary) 45%, transparent);
+  border-radius: var(--radius-pill);
+  color: var(--text-light);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+}
+
+.a-before__link:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--white);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--primary) 30%, transparent);
+}
+
+.a-before__link i {
+  color: var(--accent);
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.a-before__link:hover i {
+  color: var(--white);
+}
+
 /* ---------- Responsivo ---------- */
 @media (max-width: 1200px) {
   .a-layout { grid-template-columns: minmax(0, 1fr); }

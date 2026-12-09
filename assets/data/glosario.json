@@ -31,7 +31,7 @@
           "definicion": "Conjunto ordenado de datos personales referentes a una persona física identificada o identificable, condicionados a criterios determinados, con independencia de la forma o modalidad de su creación, tipo de soporte, procesamiento, almacenamiento y organización."
         },
         {
-          "termino": "Blog (Bitácora)",
+          "termino": "Blog (bitácora)",
           "definicion": "Procedente de los términos en inglés web y log (‘log’= diario). Sitio web periódicamente actualizado que recopila artículos de uno o varios autores, que aparecen de forma cronológica inversa en su visualización (primero el más reciente)."
         },
         {
@@ -59,7 +59,7 @@
           "definicion": "Modalidad de comunicación digital en la que los participantes interactúan simultáneamente, como en una videollamada o en un chat atendido en vivo."
         },
         {
-          "termino": "Copia de seguridad (Respaldo)",
+          "termino": "Copia de seguridad (respaldo)",
           "definicion": "Duplicado de la información que se guarda en otro medio o ubicación para recuperarla en caso de pérdida, falla o ataque informático. Es una de las prácticas de protección recomendadas en las organizaciones."
         },
         {
@@ -71,7 +71,7 @@
           "definicion": "En informática, introducir una orden al sistema para que realice una operación determinada."
         },
         {
-          "termino": "Enlace (Link / Hipervínculo)",
+          "termino": "Enlace (link / hipervínculo)",
           "definicion": "También llamados vínculos. Palabra o texto que conecta con otra información. En la web es habitual encontrar enlaces por ejemplo cuando citamos la fuente, o en nuestro caso para evitar transcribir un artículo de una ley o una sentencia en un artículo, lo enlazamos sin “gastar caracteres y tiempo” en lo que, no siendo nuestro, el usuario si quiere puede ir a leerlo haciendo click en el enlace."
         },
         {
@@ -135,11 +135,11 @@
           "definicion": "Programa o aplicación que facilita los usuarios el acceso a páginas web en internet."
         },
         {
-          "termino": "Nube (Servicios en la nube)",
+          "termino": "Nube (servicios en la nube)",
           "definicion": "Servicios de Internet que permiten alojar archivos y aplicaciones en servidores remotos para acceder a ellos desde cualquier lugar y dispositivo con conexión. En el ámbito laboral facilitan realizar tareas a distancia."
         },
         {
-          "termino": "Página web (Webpage)",
+          "termino": "Página web (webpage)",
           "definicion": "Archivo o grupo de archivos en la World Wide Web."
         },
         {
@@ -163,7 +163,7 @@
           "definicion": "Conjunto de medidas y prácticas para proteger la información y los sistemas de una organización contra pérdidas, accesos no autorizados, ataques o virus. Debe formar parte de la gestión cotidiana, no considerarse una actividad aislada."
         },
         {
-          "termino": "Sitio web (Website)",
+          "termino": "Sitio web (website)",
           "definicion": "Conjunto de páginas visibles en internet identificadas con una dirección (URL)."
         },
         {
@@ -171,7 +171,7 @@
           "definicion": "Programas de computadora, instrucciones o procedimientos que se ejecutan para operar y satisfacer las necesidades específicas de un usuario."
         },
         {
-          "termino": "TIC (Tecnologías de la Información y la Comunicación)",
+          "termino": "TIC (Tecnologías de la información y la comunicación)",
           "definicion": "Se encargan de la recogida, almacenamiento, tratamiento, difusión y transmisión de la información mediante la utilización de hardware y software como medio de sistema informático."
         },
         {
@@ -195,7 +195,7 @@
           "definicion": "Persona física que accede a un servicio, contenido o página determinada o que interactúa con una aplicación o software. Debe ser el centro al que orientar una estrategia de marketing online para facilitar su interacción."
         },
         {
-          "termino": "Videoconferencia / Videollamada",
+          "termino": "Videoconferencia / videollamada",
           "definicion": "Reunión a distancia entre dos o más personas que pueden verse y/o escucharse entre sí por medio de dispositivos. Se realiza mediante aplicaciones específicas (con cámara de vídeo y pantalla)."
         },
         {
@@ -226,31 +226,31 @@
           "definicion": "Pautas internacionales de accesibilidad para el contenido web que garantizan que los portales turísticos puedan ser consultados por personas con distintas capacidades sensoriales, visuales o motrices."
         },
         {
-          "termino": "Almacenamiento Electrónico (Memoria Flash / SSD)",
+          "termino": "Almacenamiento electrónico (memoria flash / SSD)",
           "definicion": "Tecnología de almacenamiento no volátil basada en semiconductores (memorias NAND flash) de alta velocidad, libre de componentes mecánicos, empleada en unidades de estado sólido y tarjetas de memoria."
         },
         {
-          "termino": "Almacenamiento en la Nube (Cloud Storage)",
+          "termino": "Almacenamiento en la nube (cloud storage)",
           "definicion": "Modelo de computación que permite resguardar, administrar y sincronizar archivos digitales de organizaciones turísticas en centros de datos remotos accesibles mediante Internet con alta disponibilidad."
         },
         {
-          "termino": "Almacenamiento Magnético",
+          "termino": "Almacenamiento magnético",
           "definicion": "Dispositivos secundarios (como discos duros HDD o cintas) que emplean propiedades de magnetización sobre superficies ferromagnéticas para registrar volúmenes masivos de datos a bajo costo."
         },
         {
-          "termino": "Almacenamiento Óptico",
+          "termino": "Almacenamiento óptico",
           "definicion": "Soportes de almacenamiento digital (CD, DVD, Blu-ray) que registran información mediante surcos microscópicos grabados y leídos mediante rayos láser de distintas longitudes de onda."
         },
         {
-          "termino": "Ancho de Banda",
+          "termino": "Ancho de banda",
           "definicion": "Capacidad máxima de transferencia de datos a través de un canal o conexión de red en un lapso determinado, esencial para la carga ágil de páginas web y transmisión de videos turísticos."
         },
         {
-          "termino": "Audio Digital",
+          "termino": "Audio digital",
           "definicion": "Representación numérica y discreta de una onda sonora continua mediante procesos de muestreo periódico y cuantificación de amplitud codificada en bits."
         },
         {
-          "termino": "Autenticación en Dos Factores (2FA)",
+          "termino": "Autenticación en dos factores (2FA)",
           "definicion": "Mecanismo de ciberseguridad que exige dos formas independientes de verificación para autorizar el acceso a plataformas de gestión turística, nubes corporativas o gestores web."
         },
         {
@@ -258,15 +258,15 @@
           "definicion": "Capa lógica de servidores, microservicios y bases de datos que procesa transacciones, cálculos de tarifas y reservas turísticas detrás del entorno visible para el usuario."
         },
         {
-          "termino": "Backup (Copia de Seguridad)",
+          "termino": "Backup (copia de seguridad)",
           "definicion": "Duplicación preventiva de información y bases de datos en soportes secundarios o remotos para asegurar su recuperación integral ante fallas físicas, borrados accidentales o ataques informáticos."
         },
         {
-          "termino": "Bitrate (Tasa de Bits)",
+          "termino": "Bitrate (tasa de bits)",
           "definicion": "Tasa o caudal de datos procesados por segundo en un flujo audiovisual (expresado en kbps o Mbps), determinante directo del peso del archivo y su calidad perceptual."
         },
         {
-          "termino": "Buffer (Almacenamiento Intermedio)",
+          "termino": "Buffer (almacenamiento intermedio)",
           "definicion": "Espacio de memoria temporal que almacena fragmentos de datos multimedia durante la transmisión en línea para evitar interrupciones por fluctuaciones en la red."
         },
         {
@@ -274,7 +274,7 @@
           "definicion": "Red de servidores distribuidos geográficamente que despachan contenidos estáticos (fotografías, estilos CSS, videos) desde el nodo más próximo al turista para minimizar el tiempo de carga."
         },
         {
-          "termino": "Cifrado de Datos (Encriptación)",
+          "termino": "Cifrado de datos (encriptación)",
           "definicion": "Procedimiento criptográfico que convierte datos legibles en un formato ininteligible mediante una clave secreta, protegiendo información financiera y confidencial en reposo o transmisión."
         },
         {
@@ -282,19 +282,19 @@
           "definicion": "Sistema de gestión de contenidos (como WordPress) que facilita la creación, edición, publicación y mantenimiento de portales web turísticos sin requerir programación manual continua."
         },
         {
-          "termino": "Códec (Codificador / Descodificador)",
+          "termino": "Códec (codificador / descodificador)",
           "definicion": "Algoritmo especializado de compresión y descompresión de señales de audio o video que equilibra la calidad sensorial y el tamaño del archivo multimedia para su distribución digital."
         },
         {
-          "termino": "Compresión con Pérdida (Lossy)",
+          "termino": "Compresión con pérdida (lossy)",
           "definicion": "Técnica de reducción de tamaño de archivo que descarta datos no esenciales o imperceptibles para el ojo u oído humano, logrando archivos muy ligeros pero con ligera degradación matemática."
         },
         {
-          "termino": "Compresión sin Pérdida (Lossless)",
+          "termino": "Compresión sin pérdida (lossless)",
           "definicion": "Algoritmo de compactación digital que reduce el tamaño del archivo preservando de forma íntegra e idéntica cada bit de información original (por ejemplo, PNG, FLAC o ZIP)."
         },
         {
-          "termino": "Creación de Páginas Web",
+          "termino": "Creación de páginas web",
           "definicion": "Consiste en elaborar sitios que podemos visitar por internet para crearlos se utilizan herramientas y lenguajes como HTML CSS y."
         },
         {
@@ -302,7 +302,7 @@
           "definicion": "Lenguaje formal de diseño y presentación utilizado para gobernar la estética, tipografía, paleta de colores, márgenes y adaptabilidad responsiva de un sitio web elaborado en HTML."
         },
         {
-          "termino": "Cuantificación de Audio",
+          "termino": "Cuantificación de audio",
           "definicion": "Etapa de la conversión analógica a digital en la que los valores continuos de amplitud de la onda sonora se asignan a niveles discretos según una profundidad de bits específica."
         },
         {
@@ -310,15 +310,15 @@
           "definicion": "Entorno de software integral diseñado para grabar, editar, procesar efectos, ecualizar, mezclar y masterizar pistas de audio y cápsulas sonoras de promoción turística."
         },
         {
-          "termino": "Digitalización de la Información",
+          "termino": "Digitalización de la información",
           "definicion": "Es cuando pasamos información que tenemos en físico a un formato digital para guardarla compartirla o utilizarla en una computadora."
         },
         {
-          "termino": "Disco de Estado Sólido (SSD)",
+          "termino": "Disco de estado sólido (SSD)",
           "definicion": "Unidad de almacenamiento secundario sin componentes mecánicos en rotación que ofrece tiempos de acceso casi instantáneos y alta tolerancia a vibraciones físicas en equipos portátiles."
         },
         {
-          "termino": "Disco Duro Magnético (HDD)",
+          "termino": "Disco duro magnético (HDD)",
           "definicion": "Dispositivo electromecánico que almacena datos mediante la orientación magnética de sectores sobre platos metálicos o de vidrio que giran a altas revoluciones por minuto."
         },
         {
@@ -334,31 +334,31 @@
           "definicion": "Nombre exclusivo que identifica un portal o servidor en la red mundial, compuesto por el nombre de la organización y una extensión de nivel superior (como .com, .gob o .travel)."
         },
         {
-          "termino": "DPI / PPI (Puntos / Píxeles por Pulgada)",
+          "termino": "DPI / PPI (puntos / píxeles por pulgada)",
           "definicion": "Medidas de resolución espacial: PPI mide la densidad de píxeles en dispositivos de pantalla digital, mientras que DPI determina la concentración de puntos de tinta por pulgada en impresión física."
         },
         {
-          "termino": "Edición de Video no Lineal (NLE)",
+          "termino": "Edición de video no lineal (NLE)",
           "definicion": "Técnica contemporánea de montaje audiovisual que permite manipular tomas, audios y efectos en cualquier orden sobre una línea temporal sin alterar los archivos de origen."
         },
         {
-          "termino": "Editor de Audio",
+          "termino": "Editor de audio",
           "definicion": "Son programas que nos ayudan a trabajar con sonidos y grabaciones podemos cortar partes de un audio unir varios sonidos o quitar ruidos que no queremos."
         },
         {
-          "termino": "Editores de Imágenes",
+          "termino": "Editores de imágenes",
           "definicion": "Son aplicaciones que sirven para modificar fotografías o dibujos. Con ellas podemos recortar imágenes cambiar colores mejorar para la iluminación o agregar efectos."
         },
         {
-          "termino": "Editores de Video",
+          "termino": "Editores de video",
           "definicion": "Permiten modificar grabaciones quitar escenas agregar música colocar textos y juntar diferentes videos para crear uno solo."
         },
         {
-          "termino": "Formato Vectorial",
+          "termino": "Formato vectorial",
           "definicion": "Gráfico digital formulado a partir de fórmulas matemáticas (coordenadas, líneas, curvas Bézier) que permite redimensionar la figura sin experimentar pérdida alguna de nitidez ni pixelación."
         },
         {
-          "termino": "Frame Rate (Cuadros por Segundo - FPS)",
+          "termino": "Frame rate (cuadros por segundo - FPS)",
           "definicion": "Frecuencia con que se proyectan fotogramas consecutivos por unidad de tiempo en una animación o video, determinando la sensación de fluidez en recorridos turísticos audiovisuales."
         },
         {
@@ -366,7 +366,7 @@
           "definicion": "Parte visual e interactiva de un sitio web que se procesa y ejecuta en el navegador del usuario, encargada de la interfaz gráfica y la experiencia directa del visitante."
         },
         {
-          "termino": "Hosting (Alojamiento Web)",
+          "termino": "Hosting (alojamiento web)",
           "definicion": "Servicio de infraestructura que suministra espacio de almacenamiento, memoria y enlace permanente a Internet para alojar los archivos constitutivos de un sitio web."
         },
         {
@@ -378,15 +378,15 @@
           "definicion": "Protocolo seguro de transferencia de hipertexto que utiliza certificados digitales de cifrado (SSL/TLS) para blindar la privacidad e integridad de los datos entre cliente y servidor."
         },
         {
-          "termino": "Imagen Raster (Mapa de Bits)",
+          "termino": "Imagen ráster (mapa de bits)",
           "definicion": "Estructura gráfica compuesta por una matriz bidimensional de píxeles; su resolución está predefinida, por lo que su ampliación excesiva produce pixelación y pérdida de detalle."
         },
         {
-          "termino": "Integradores de Medios",
+          "termino": "Integradores de medios",
           "definicion": "Son herramientas que nos permiten juntar texto imágenes sonidos y videos en un mismo trabajo se utilizan mucho para hacer presentaciones y contenido multimedia."
         },
         {
-          "termino": "Interfaz de Usuario (UI)",
+          "termino": "Interfaz de usuario (UI)",
           "definicion": "Entorno gráfico conformado por menús, tipografías, botones e iconografía que permite una comunicación clara e intuitiva entre la persona usuaria y el sistema digital."
         },
         {
@@ -394,11 +394,11 @@
           "definicion": "Lenguaje de programación interpretado en navegadores que confiere reactividad, validación interactiva de reservas y dinamismo funcional a las páginas web turísticas."
         },
         {
-          "termino": "Línea de Tiempo (Timeline)",
+          "termino": "Línea de tiempo (timeline)",
           "definicion": "Área gráfica horizontal en editores multimedia donde se posicionan y secuencian cronológicamente las pistas de audio, video, efectos y títulos de un proyecto."
         },
         {
-          "termino": "Medios de Almacenamiento",
+          "termino": "Medios de almacenamiento",
           "definicion": "Son dispositivos o servicios donde podemos guardar nuestros archivos para utilizarlos después un ejemplo sería una memoria USB un disco duro o Google drive."
         },
         {
@@ -406,7 +406,7 @@
           "definicion": "Datos informativos encapsulados en archivos multimedia que consignan detalles técnicos como autoría, fecha, geolocalización GPS, cámara utilizada y parámetros de captura fotográfica."
         },
         {
-          "termino": "Muestreo de Audio (Sample Rate)",
+          "termino": "Muestreo de audio (sample rate)",
           "definicion": "Frecuencia con que se toman lecturas instantáneas del voltaje de una señal de audio por segundo (habitualmente 44.1 kHz o 48 kHz) durante la conversión analógica-digital."
         },
         {
@@ -414,19 +414,19 @@
           "definicion": "Unidad mínima direccionable de color que constituye una imagen digital de mapa de bits en una pantalla o dispositivo de visualización electrónica."
         },
         {
-          "termino": "Procesadores de Texto",
+          "termino": "Procesadores de texto",
           "definicion": "Son programas que usamos para escribir y modificar documentos. También permite cambiar el tamaño de las letras, agregar imágenes y organizar la información. Un ejemplo es Word."
         },
         {
-          "termino": "Redundancia de Datos (RAID)",
+          "termino": "Redundancia de datos (RAID)",
           "definicion": "Arquitectura de almacenamiento que combina múltiples discos físicos en una sola unidad lógica para garantizar la continuidad operativa y evitar pérdidas de datos ante roturas de hardware."
         },
         {
-          "termino": "Responsive Design (Diseño Adaptativo)",
+          "termino": "Responsive design (diseño adaptativo)",
           "definicion": "Filosofía de diseño web que emplea rejillas fluidas y consultas de medios para que la interfaz se reorganice automáticamente al tamaño de pantalla de teléfonos, tabletas o computadoras."
         },
         {
-          "termino": "SEO On-Page (Optimización para Buscadores)",
+          "termino": "SEO on-page (optimización para buscadores)",
           "definicion": "Conjunto de prácticas en la redacción, etiquetado HTML y optimización técnica de un sitio web para mejorar su posición orgánica en los resultados de motores de búsqueda turísticos."
         },
         {
@@ -434,11 +434,11 @@
           "definicion": "Formato vectorial abierto basado en XML ideal para reproducir logotipos, diagramas y mapas turísticos en navegadores sin pérdida de nitidez y con un peso de archivo reducido."
         },
         {
-          "termino": "Utilerías Típicas",
+          "termino": "Utilerías típicas",
           "definicion": "Son programas que ayudan a cuidar y mantener en buen estado una computadora algunos ejemplos son los antivirus los limpiadores de archivos y las herramientas para comprimir documentos."
         },
         {
-          "termino": "UX (Experiencia de Usuario)",
+          "termino": "UX (experiencia de usuario)",
           "definicion": "Grado de satisfacción, facilidad, claridad cognitiva y bienestar emocional que experimenta un turista o usuario al interactuar con un portal, aplicación o servicio digital."
         }
       ]
@@ -489,7 +489,7 @@
           "definicion": "Signo que separa los argumentos de una función. En configuraciones regionales en español suele ser el punto y coma (;); si la instalación utiliza comas, se sustituye el separador según corresponda."
         },
         {
-          "termino": "Funciones Estadísticas",
+          "termino": "Funciones estadísticas",
           "definicion": "Son herramientas analíticas diseñadas para poder agrupar, contar, promediar y evaluar datos numéricos con el fin de identificar tendencias, valores máximos, valores mínimos y distribuciones probabilísticas."
         },
         {
@@ -501,7 +501,7 @@
           "definicion": "Valor central de un conjunto de datos ordenados. En Excel se obtiene con la función MEDIANA."
         },
         {
-          "termino": "Funciones Matemáticas",
+          "termino": "Funciones matemáticas",
           "definicion": "Son comandos que se usan para poder resolver problemas algebraicos, manipulación de números y propiedades aritméticas como redondeos, sumatorias, raíces entre otras."
         },
         {
@@ -509,7 +509,7 @@
           "definicion": "Función matemática que multiplica los elementos correspondientes de dos o más rangos y suma los resultados; por ejemplo, cantidades por precios unitarios para obtener el ingreso total en una sola fórmula."
         },
         {
-          "termino": "Funciones Trigonométricas",
+          "termino": "Funciones trigonométricas",
           "definicion": "Operaciones matemáticas avanzadas destinadas al estudio y cálculo de las razones geométricas de los triángulos, como las funciones seno, coseno, tangente, aplicadas a valores angulares convertidos comúnmente en radianes."
         },
         {
@@ -517,7 +517,7 @@
           "definicion": "Unidad de medida de ángulos que utilizan las funciones trigonométricas de Excel. Cuando el ángulo está en grados se convierte con la función RADIANES; la función GRADOS hace la conversión inversa."
         },
         {
-          "termino": "Funciones Financieras",
+          "termino": "Funciones financieras",
           "definicion": "Son fórmulas orientadas a la administración económica y contable que automatizan el cálculo de préstamos, tasas de interés, amortizaciones, planes de ahorro y la evaluación del rendimiento de inversiones en el transcurso del tiempo."
         },
         {
@@ -561,7 +561,7 @@
           "definicion": "Forma en que Excel almacena fechas y horas: como números. Esto permite calcular diferencias entre fechas (por ejemplo, las noches de estancia con DIAS), ordenarlas cronológicamente y generar reportes por periodos."
         },
         {
-          "termino": "Funciones de Anidación",
+          "termino": "Funciones de anidación",
           "definicion": "Se trata de definir una función dentro del cuerpo de otra función, o bien al diseño de funciones jerárquicas dentro del núcleo del sistema."
         },
         {

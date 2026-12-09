@@ -7,7 +7,7 @@
       "Permite que múltiples usuarios colaboren directamente en la creación, edición y actualización consensuada de contenidos desde el navegador.",
       "Sólo el creador original puede escribir y nadie más puede leer el texto.",
       "Es una hoja de cálculo exclusiva para procesar nóminas hoteleras.",
-      "Se actualiza únicamente una vez al año mediante una revista impresa."
+      "Se actualiza, únicamente, una vez al año mediante una revista impresa."
     ],
     "answer": "Permite que múltiples usuarios colaboren directamente en la creación, edición y actualización consensuada de contenidos desde el navegador.",
     "explicacion": "Las wikis se fundamentan en la inteligencia colectiva y el trabajo colaborativo distribuido (ej. Wikipedia o wikis corporativas de destinos)."
@@ -15,7 +15,7 @@
   {
     "id": 2,
     "type": "opcion_multiple",
-    "question": "¿Qué es un Ambiente Virtual de Aprendizaje (AVA o LMS)?",
+    "question": "¿Qué es un ambiente virtual de aprendizaje (AVA o LMS)?",
     "options": [
       "Una plataforma digital estructurada (como Moodle o Classroom) para gestionar cursos, entregar recursos, realizar foros y evaluar actividades académicas.",
       "Un simulador de vuelo exclusivo para pilotos comerciales.",
@@ -53,12 +53,12 @@
     "type": "opcion_multiple",
     "question": "¿Qué ventaja aporta utilizar suites de aplicación en línea (como Google Docs o Excel Online) en equipos de turismo?",
     "options": [
-      "Facilita que varios integrantes redacten propuestas o analicen datos al mismo tiempo sin necesidad de enviarse copias dispersas por correo.",
+      "Facilita que varios integrantes redacten propuestas o analicen datos, al mismo tiempo, sin necesidad de enviarse copias dispersas por correo.",
       "Impide que el archivo pueda ser descargado a una computadora local.",
-      "Obliga a que todos los integrantes usen exactamente la misma marca de computadora.",
-      "Borra automáticamente los comentarios de los docentes o supervisores."
+      "Obliga a que todos los integrantes usen, exactamente, la misma marca de computadora.",
+      "Borra, automáticamente, los comentarios de los docentes o supervisores."
     ],
-    "answer": "Facilita que varios integrantes redacten propuestas o analicen datos al mismo tiempo sin necesidad de enviarse copias dispersas por correo.",
+    "answer": "Facilita que varios integrantes redacten propuestas o analicen datos, al mismo tiempo, sin necesidad de enviarse copias dispersas por correo.",
     "explicacion": "Elimina la confusión de múltiples versiones de archivo y centraliza las evidencias de trabajo colaborativo."
   },
   {

@@ -1,0 +1,166 @@
+/* ==========================================================================
+   SIMULADOR DE CASOS Y EVALUACIONES INTEGRADORAS (Unidades I, II y III)
+   Estilos del stepper de fases, paneles y cuadrícula responsiva
+   ========================================================================== */
+
+.sim-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Barra de pasos (Stepper) */
+.sim-stepper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--u-card-border, var(--border-color));
+}
+
+.sim-step-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md, 12px);
+  border: 1px solid var(--u-card-border, var(--border-color));
+  background: var(--surface, rgba(255, 255, 255, 0.04));
+  color: var(--text-soft);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.sim-step-btn:hover {
+  background: color-mix(in srgb, var(--primary) 14%, var(--surface, transparent));
+  border-color: color-mix(in srgb, var(--primary) 45%, transparent);
+  color: var(--text-light);
+}
+
+.sim-step-btn.is-active {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--primary) 85%, #4f46e5), var(--primary));
+  border-color: var(--accent);
+  color: var(--white, #ffffff);
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--primary) 35%, transparent);
+}
+
+.sim-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--white, #ffffff) 16%, transparent);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.sim-step-btn.is-active .sim-step-num {
+  background: color-mix(in srgb, var(--white, #ffffff) 25%, transparent);
+  color: var(--white, #ffffff);
+}
+
+/* Paneles de fase */
+.sim-panel {
+  display: none;
+  animation: u-rise 0.25s var(--u-ease, ease) both;
+}
+
+.sim-panel.is-active {
+  display: block;
+}
+
+/* Encabezado de etapa */
+.sim-stage-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 18px;
+  border-radius: var(--radius-md, 12px);
+  background: color-mix(in srgb, var(--primary) 8%, var(--surface, transparent));
+  border: 1px solid color-mix(in srgb, var(--primary) 24%, var(--border-color));
+}
+
+.sim-stage-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill, 999px);
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.sim-stage-title {
+  margin: 0;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+.sim-stage-desc {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--text-soft);
+}
+
+/* Cuadrícula de 2 columnas adaptable */
+.sim-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Tablas e inputs dentro del simulador */
+.sim-panel table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.sim-panel .a-card {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.sim-panel select,
+.sim-panel input[type="text"],
+.sim-panel textarea {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .sim-stepper {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .sim-step-btn {
+    padding: 8px 10px;
+    font-size: 0.82rem;
+  }
+
+  .sim-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .sim-stepper {
+    grid-template-columns: 1fr;
+  }
+}

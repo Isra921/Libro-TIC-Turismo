@@ -61,7 +61,7 @@
   {
     "id": 6,
     "type": "opcion_multiple",
-    "question": "¿Qué protocolo garantiza que los datos que viajan entre el navegador del turista y el servidor web viajen cifrados y seguros?",
+    "question": "¿Qué protocolo garantiza que los datos que viajan entre el navegador del turista y el servidor web, viajen cifrados y seguros?",
     "options": [
       "HTTPS (HyperText Transfer Protocol Secure)",
       "HTTP sin cifrado",

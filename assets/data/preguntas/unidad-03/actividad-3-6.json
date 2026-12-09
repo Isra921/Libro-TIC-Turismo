@@ -84,7 +84,7 @@
   {
     "id": 9,
     "type": "opcion_multiple",
-    "question": "¿Qué combinación responde «¿Qué servicio aparece más veces?»",
+    "question": "¿Qué combinación responde «¿Qué servicio aparece más veces?»?",
     "options": [
       "Filas: Servicio · Valores: Recuento de Folio",
       "Filas: Destino · Valores: Suma de Total a pagar",

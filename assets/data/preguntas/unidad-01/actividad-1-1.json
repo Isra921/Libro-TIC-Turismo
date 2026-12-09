@@ -2,7 +2,7 @@
   {
     "id": 1,
     "type": "opcion_multiple",
-    "question": "¿Cuál es la función primordial de las Tecnologías de la Información y la Comunicación (TIC)?",
+    "question": "¿Cuál es la función primordial de las tecnologías de la información y la comunicación (TIC)?",
     "options": [
       "Capturar, procesar, administrar, almacenar, transmitir y compartir información mediante hardware y software para reducir tiempos, costos y esfuerzos.",
       "Fabricar exclusivamente componentes físicos de circuitos integrados para computadoras de escritorio.",

@@ -4,12 +4,12 @@
     "type": "opcion_multiple",
     "question": "¿Cuál es la diferencia entre comunicación sincrónica y asincrónica en medios digitales?",
     "options": [
-      "En la sincrónica los participantes interactúan simultáneamente; la asincrónica posibilita la participación en diferentes momentos.",
+      "En la sincrónica, los participantes interactúan simultáneamente; la asincrónica posibilita la participación en diferentes momentos.",
       "La sincrónica sólo utiliza papel y la asincrónica utiliza señales de radio analógicas.",
       "La sincrónica se realiza exclusivamente por correo postal y la asincrónica por videollamada.",
       "Son modalidades idénticas que exigen que todos los usuarios estén conectados al mismo tiempo."
     ],
-    "answer": "En la sincrónica los participantes interactúan simultáneamente; la asincrónica posibilita la participación en diferentes momentos.",
+    "answer": "En la sincrónica, los participantes interactúan simultáneamente; la asincrónica posibilita la participación en diferentes momentos.",
     "explicacion": "Una videollamada o un chat atendido en vivo son comunicación sincrónica; los foros o las secciones de comentarios de un blog son asincrónicos. Ninguna modalidad es mejor que otra en todos los casos."
   },
   {
@@ -32,7 +32,7 @@
     "options": [
       "Organizar la conversación en hilos por tema, de forma estructurada y consultable, para que se lean respuestas previas y se aporten argumentos.",
       "Emitir sonidos instantáneos que obliguen a contestar en menos de dos segundos.",
-      "Borrar automáticamente los mensajes una vez que son leídos.",
+      "Borrar automáticamente los mensajes, una vez que son leídos.",
       "Limitar los mensajes a 140 caracteres sin permitir archivos adjuntos."
     ],
     "answer": "Organizar la conversación en hilos por tema, de forma estructurada y consultable, para que se lean respuestas previas y se aporten argumentos.",
@@ -45,7 +45,7 @@
     "options": [
       "Un lugar o sección de una página web donde se publica información sobre un tema específico, clasificada por categorías o etiquetas y ordenada cronológicamente.",
       "Un software para editar fórmulas matemáticas complejas en hojas de cálculo.",
-      "Una base de datos cerrada accesible únicamente con contraseña bancaria.",
+      "Una base de datos cerrada; accesible, únicamente, con contraseña bancaria.",
       "Un dispositivo de hardware para imprimir tickets de venta."
     ],
     "answer": "Un lugar o sección de una página web donde se publica información sobre un tema específico, clasificada por categorías o etiquetas y ordenada cronológicamente.",

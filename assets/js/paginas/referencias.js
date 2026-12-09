@@ -77,7 +77,7 @@
                     await navigator.clipboard.writeText(citationText);
                     const originalText = btn.innerHTML;
                     btn.classList.add('is-copied');
-                    btn.innerHTML = '<i class="fas fa-check"></i> ¡Copiado!';
+                    btn.innerHTML = '<i class="fas fa-check"></i> ¡Copiado al portapapeles!';
                     setTimeout(() => {
                         btn.classList.remove('is-copied');
                         btn.innerHTML = originalText;
@@ -91,10 +91,10 @@
                     document.execCommand('copy');
                     document.body.removeChild(textarea);
                     btn.classList.add('is-copied');
-                    btn.innerHTML = '<i class="fas fa-check"></i> ¡Copiado!';
+                    btn.innerHTML = '<i class="fas fa-check"></i> ¡Copiado al portapapeles!';
                     setTimeout(() => {
                         btn.classList.remove('is-copied');
-                        btn.innerHTML = '<i class="fas fa-copy"></i> Cita APA';
+                        btn.innerHTML = '<i class="fas fa-copy"></i> Copiar referencia';
                     }, 2000);
                 }
             });

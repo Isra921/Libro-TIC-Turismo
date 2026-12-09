@@ -35,7 +35,7 @@
   {
     "id": 4,
     "type": "opcion_multiple",
-    "question": "¿Qué símbolo se utiliza en Excel para el operador de concatenación (unir cadenas de texto, como nombre y apellido de un huésped)?",
+    "question": "¿Qué símbolo se utiliza en Excel para el operador de concatenación (unir cadenas de texto como nombre y apellido de un huésped)?",
     "options": [
       "& (ampersand)",
       "# (numeral)",

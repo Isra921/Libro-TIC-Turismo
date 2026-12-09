@@ -13,6 +13,8 @@
 html {
   color-scheme: dark;
   scroll-behavior: smooth;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 body {
@@ -21,6 +23,8 @@ body {
   color: var(--text-light);
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.45;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 img {
@@ -233,38 +237,64 @@ body.pagina-inicio .site-nav .brand-logo {
 
 @media (max-width: 768px) {
   .site-nav {
-    width: calc(100% - 24px);
+    width: calc(100% - 20px);
+    max-width: calc(100% - 20px);
     top: 8px;
-    padding: 10px 16px;
+    padding: 8px 14px;
+    min-height: 56px;
     border-radius: 18px;
     flex-wrap: wrap;
+    gap: 8px;
   }
-  /* La marca cede espacio para que el botón ☰ quede en la misma fila (antes bajaba a otra
-     línea y la barra, más alta, tapaba el inicio de la página). */
+  /* La marca cede espacio para que el botón ☰ quede en la misma fila */
   .site-nav .brand {
     flex: 1 1 0;
     min-width: 0;
+    overflow: hidden;
+  }
+  .site-nav .brand .brand-title {
+    font-size: 0.82rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .site-nav .brand .brand-sub {
+    font-size: 0.62rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .site-nav .nav-toggle {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    min-width: 44px;
-    min-height: 44px;
+    min-width: 42px;
+    min-height: 42px;
+    width: 42px;
+    height: 42px;
+    padding: 0;
   }
   .site-nav nav {
     display: none;
     width: 100%;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-    margin-top: 10px;
+    align-items: stretch;
+    gap: 4px;
+    margin-top: 8px;
     padding-top: 10px;
     border-top: 1px solid var(--border-color);
   }
   .site-nav nav.is-open {
     display: flex;
+  }
+  .site-nav nav a {
+    padding: 10px 12px;
+    font-size: 0.88rem;
+    border-radius: 8px;
+    min-height: 44px;
+    width: 100%;
+    box-sizing: border-box;
   }
 }
 

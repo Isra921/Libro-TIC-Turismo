@@ -48,6 +48,14 @@
           </ul>
         </header>
 
+                <section class="a-card a-card--before" aria-labelledby="antesTitulo">
+          <h2 class="a-card__title" id="antesTitulo"><i class="fas fa-lightbulb" aria-hidden="true"></i> Antes de empezar</h2>
+          <p class="a-before__text">Las preguntas se basan en el tema 2.2. Si alguna te cuesta trabajo o deseas refrescar los conceptos antes de resolver la actividad, repasa el tema y vuelve a intentarlo: en cada intento cambia el orden de las preguntas.</p>
+          <div class="a-before__actions">
+            <a class="a-before__link" id="enlaceRepaso" href="../temas/tema-02-02.html"><i class="fas fa-book-open" aria-hidden="true"></i><span>Repasar el tema 2.2</span></a>
+          </div>
+        </section>
+
         <section class="a-card" aria-labelledby="instruccionesTitulo">
           <h2 class="a-card__title" id="instruccionesTitulo">Instrucciones</h2>
           <ol class="a-steps">
@@ -61,58 +69,28 @@
         <section class="a-card a-exercise" aria-labelledby="ejercicioTitulo">
           <div class="a-exercise__bar">
             <h2 class="a-exercise__label" id="ejercicioTitulo">Ejercicio</h2>
-            <span class="a-exercise__counter" id="contadorPregunta">Pregunta 1 de 8</span>
+            <span class="a-exercise__count" id="ejercicioContador"></span>
           </div>
-
-          <div id="cajaPregunta" class="a-question-box" aria-live="polite"></div>
-
-          <div class="a-actions">
-            <button type="button" class="u-btn u-btn--primary" id="btnComprobar">
-              Comprobar respuesta <i class="fas fa-check" aria-hidden="true"></i>
-            </button>
-            <button type="button" class="u-btn u-btn--primary" id="btnSiguiente" hidden>
-              Siguiente pregunta <i class="fas fa-arrow-right" aria-hidden="true"></i>
-            </button>
-            <button type="button" class="u-btn u-btn--secondary" id="btnReiniciar" hidden>
-              Intentar de nuevo <i class="fas fa-rotate" aria-hidden="true"></i>
-            </button>
-          </div>
-
-          <div id="cajaFeedback" class="a-feedback" hidden aria-live="assertive"></div>
-        </section>
-
-        <section class="a-card a-summary" id="seccionResumen" hidden aria-labelledby="resumenTitulo">
-          <h2 class="a-card__title" id="resumenTitulo">Resumen del intento</h2>
-          <div class="a-summary__score">
-            <span class="a-summary__value" id="puntajeFinal">0 / 0</span>
-            <p class="a-summary__msg" id="mensajeFinal"></p>
-          </div>
-          <div class="a-summary__actions">
-            <button type="button" class="u-btn u-btn--primary" id="btnReintentarResumen">
-              Repetir actividad <i class="fas fa-rotate" aria-hidden="true"></i>
-            </button>
-            <a class="u-btn u-btn--secondary" href="../temas/tema-02-02.html">
-              Volver al tema 2.2 <i class="fas fa-arrow-left" aria-hidden="true"></i>
-            </a>
+          <div class="a-exercise__body" id="ejercicio" aria-busy="true">
+            <p class="u-loading">Cargando preguntas…</p>
           </div>
         </section>
+
+        <div id="retroalimentacion" aria-live="polite"></div>
+
+        <nav class="a-pager" id="actividadNavegacion" aria-label="Navegación de la actividad">
+          <a class="a-pager__prev" href="../temas/tema-02-02.html"><i class="fas fa-arrow-left" aria-hidden="true"></i> Volver al tema 2.2</a>
+          <a class="u-btn u-btn--primary" href="../temas/tema-02-03.html">Siguiente contenido <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </nav>
       </div>
 
-      <aside class="a-side" aria-label="Información complementaria">
-        <div class="a-side-card">
-          <p class="a-side-card__title">Otras actividades de la unidad</p>
-          <div id="actividadesLista"></div>
-        </div>
-
-        <div class="a-side-card">
-          <p class="a-side-card__title">Navegación</p>
-          <a class="u-btn u-btn--secondary u-btn--block" href="../temas/tema-02-02.html">
-            <i class="fas fa-book-open" aria-hidden="true"></i> Leer tema 2.2
-          </a>
-          <a class="u-btn u-btn--secondary u-btn--block" href="../index.html" style="margin-top: 8px;">
-            <i class="fas fa-arrow-left" aria-hidden="true"></i> Volver a la Unidad II
-          </a>
-        </div>
+      <aside class="a-sidebar" aria-label="Apoyo de la actividad">
+        <nav class="a-side-card" aria-labelledby="otrasTitulo">
+          <h2 class="a-side-title" id="otrasTitulo">Otras actividades</h2>
+          <div id="otrasActividades">
+            <a class="a-side-link" href="../index.html"><i class="fas fa-layer-group" aria-hidden="true"></i><span>Ver la unidad II</span></a>
+          </div>
+        </nav>
       </aside>
     </div>
   </main>

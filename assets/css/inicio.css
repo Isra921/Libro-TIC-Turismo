@@ -2500,13 +2500,576 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 3px s
 }
 
 
-/* "Instituto Politécnico Nacional" siempre en una sola línea, y la escuela
-   debajo, también en una línea y un poco más pequeña. En lugar de partir el texto, el tamaño se reduce
-   con el ancho disponible del encabezado (unidades cqi). */
-.hero-title-ipn,
-.hero-title-est, .hero-title-esit {
-    white-space: nowrap !important;
-    overflow-wrap: normal !important;
+
+/* En pantallas grandes (escritorio), mantener el título institucional en una sola línea */
+@media (min-width: 769px) {
+    .hero-title-ipn,
+    .hero-title-est, .hero-title-esit {
+        white-space: nowrap !important;
+        overflow-wrap: normal !important;
+    }
+    .hero-title-ipn  { font-size: min(calc(var(--hero-title-base) * 3), 6.8cqi); }
+    .hero-title-est, .hero-title-esit { font-size: min(calc(var(--hero-title-base) * 2.5), 5.2cqi); }
 }
-.hero-title-ipn  { font-size: min(calc(var(--hero-title-base) * 3), 6.8cqi); }
-.hero-title-est, .hero-title-esit { font-size: min(calc(var(--hero-title-base) * 2.5), 5.2cqi); }
+
+/* ==========================================================================
+   OPTIMIZACIÓN RESPONSIVA INTEGRAL (Móviles y Tablets)
+   ========================================================================== */
+
+/* --- VISTA MÓVIL Y TABLET (<= 768px) --- */
+@media (max-width: 768px) {
+    /* Prevenir scroll horizontal */
+    html, body {
+        max-width: 100vw;
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 14px 16px !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Barra de navegación superior */
+    .site-nav {
+        position: fixed !important;
+        top: 8px !important;
+        left: 50% !important;
+        transform: translate(-50%, 0) !important;
+        width: calc(100% - 20px) !important;
+        max-width: calc(100% - 20px) !important;
+        min-height: 56px !important;
+        padding: 8px 14px !important;
+        border-radius: 18px !important;
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        gap: 8px !important;
+        box-sizing: border-box !important;
+    }
+
+    .site-nav.is-hidden {
+        transform: translate(-50%, -130%) !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+    }
+
+    .site-nav.is-at-top,
+    .site-nav:hover,
+    .site-nav:focus-within {
+        transform: translate(-50%, 0) !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+    }
+
+    .site-nav .brand {
+        flex: 1 1 0 !important;
+        min-width: 0 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        text-align: left !important;
+    }
+
+    .site-nav .brand .brand-title {
+        font-size: 0.82rem !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+        max-width: 100% !important;
+        text-align: left !important;
+    }
+
+    .site-nav .brand .brand-sub {
+        font-size: 0.62rem !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+        max-width: 100% !important;
+        text-align: left !important;
+    }
+
+    .site-nav .nav-toggle {
+        display: inline-flex !important;
+        position: static !important;
+        align-items: center !important;
+        justify-content: center !important;
+        min-width: 42px !important;
+        min-height: 42px !important;
+        width: 42px !important;
+        height: 42px !important;
+        padding: 0 !important;
+        flex-shrink: 0 !important;
+        background: color-mix(in srgb, var(--surface) 60%, transparent) !important;
+        border: 1px solid var(--border-color) !important;
+        border-radius: 10px !important;
+        color: var(--text-light) !important;
+        font-size: 1.1rem !important;
+        cursor: pointer !important;
+    }
+
+    .site-nav nav,
+    .site-nav nav#main-navigation {
+        display: none !important;
+        width: 100% !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 4px !important;
+        margin-top: 8px !important;
+        padding-top: 10px !important;
+        border-top: 1px solid var(--border-color) !important;
+    }
+
+    .site-nav nav.is-open,
+    .site-nav nav#main-navigation.is-open {
+        display: flex !important;
+    }
+
+    .site-nav nav a {
+        display: flex !important;
+        align-items: center !important;
+        gap: 12px !important;
+        padding: 10px 12px !important;
+        font-size: 0.88rem !important;
+        color: var(--text-muted-light) !important;
+        border-radius: 8px !important;
+        min-height: 44px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    .site-nav nav a:hover,
+    .site-nav nav a.active {
+        background: color-mix(in srgb, var(--primary) 15%, transparent) !important;
+        color: var(--primary) !important;
+    }
+
+    /* Sección Principal (Hero) */
+    .hero-section {
+        margin-top: 76px !important;
+        padding: 24px 16px 28px !important;
+        border-radius: 20px !important;
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        grid-template-areas:
+            "ipn est"
+            "lockup lockup"
+            "content content" !important;
+        row-gap: 18px !important;
+        column-gap: 16px !important;
+        align-items: center !important;
+        justify-items: center !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        overflow: hidden !important;
+    }
+
+    .hero-emblem-ipn {
+        grid-area: ipn !important;
+        grid-column: auto !important;
+        grid-row: auto !important;
+        width: auto !important;
+        height: auto !important;
+        max-height: 96px !important;
+        max-width: 110px !important;
+        object-fit: contain !important;
+        justify-self: center !important;
+    }
+
+    .hero-emblem-est, .hero-emblem-esit {
+        grid-area: est !important;
+        grid-column: auto !important;
+        grid-row: auto !important;
+        width: auto !important;
+        height: auto !important;
+        max-height: 90px !important;
+        max-width: 110px !important;
+        object-fit: contain !important;
+        justify-self: center !important;
+    }
+
+    .hero-institutional {
+        grid-area: lockup !important;
+        grid-column: auto !important;
+        grid-row: auto !important;
+        width: 100% !important;
+        margin: 0 !important;
+        display: block !important;
+    }
+
+    .hero-title-lockup {
+        width: 100% !important;
+        max-width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+        gap: 6px !important;
+    }
+
+    .hero-title-ipn {
+        font-size: clamp(1.1rem, 4.8vw, 1.55rem) !important;
+        font-weight: 800 !important;
+        white-space: normal !important;
+        overflow-wrap: break-word !important;
+        word-break: normal !important;
+        line-height: 1.22 !important;
+        text-align: center !important;
+        color: var(--text-light) !important;
+    }
+
+    .hero-title-est, .hero-title-esit {
+        font-size: clamp(0.95rem, 3.8vw, 1.3rem) !important;
+        font-weight: 700 !important;
+        white-space: normal !important;
+        overflow-wrap: break-word !important;
+        word-break: normal !important;
+        line-height: 1.25 !important;
+        text-align: center !important;
+        color: var(--text-muted-light) !important;
+    }
+
+    .hero-title-materia,
+    .hero-title-lockup h1 {
+        font-size: clamp(1.35rem, 6vw, 1.95rem) !important;
+        font-weight: 800 !important;
+        white-space: normal !important;
+        overflow-wrap: break-word !important;
+        word-break: normal !important;
+        line-height: 1.2 !important;
+        margin: 6px 0 0 !important;
+        text-align: center !important;
+        color: var(--text-light) !important;
+    }
+
+    .hero-content {
+        grid-area: content !important;
+        grid-column: auto !important;
+        grid-row: auto !important;
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    .hero-copy {
+        width: 100% !important;
+    }
+
+    .hero-actions {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 10px !important;
+        width: 100% !important;
+        margin-top: 14px !important;
+    }
+
+    .cta-button, .secondary-button {
+        width: 100% !important;
+        min-height: 48px !important;
+        padding: 12px 18px !important;
+        font-size: 0.95rem !important;
+        justify-content: center !important;
+        text-align: center !important;
+        box-sizing: border-box !important;
+    }
+
+    .hero-stats {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 12px 16px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 18px auto 0 !important;
+        padding-top: 14px !important;
+        border-top: 1px solid var(--border-color) !important;
+        box-sizing: border-box !important;
+    }
+
+    .hero-stats span {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+        font-size: 0.72rem !important;
+    }
+
+    .hero-stats strong {
+        font-size: 1.3rem !important;
+        line-height: 1.1 !important;
+        margin-bottom: 2px !important;
+    }
+
+    /* Sección de Bienvenida y Panel de Material */
+    .welcome-section {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 24px !important;
+        padding: 24px 0 28px !important;
+        width: 100% !important;
+    }
+
+    .welcome-copy h2 {
+        font-size: clamp(1.5rem, 5.5vw, 2.1rem) !important;
+        margin: 0 0 12px !important;
+    }
+
+    .welcome-content {
+        max-height: none !important;
+        overflow-y: visible !important;
+        padding: 0 !important;
+        mask-image: none !important;
+        -webkit-mask-image: none !important;
+    }
+
+    .welcome-content p {
+        font-size: 0.93rem !important;
+        line-height: 1.55 !important;
+        text-align: left !important;
+        margin-bottom: 12px !important;
+    }
+
+    .material-panel {
+        padding: 18px 14px !important;
+        border-radius: 18px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    .material-panel h3 {
+        font-size: 1.15rem !important;
+        margin: 0 0 14px !important;
+    }
+
+    .quick-links {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 8px !important;
+        width: 100% !important;
+    }
+
+    .quick-link {
+        display: flex !important;
+        align-items: center !important;
+        min-height: auto !important;
+        padding: 12px 14px !important;
+        gap: 12px !important;
+        border-radius: 12px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    .quick-link i {
+        font-size: 1.15rem !important;
+        flex-shrink: 0 !important;
+        width: 24px !important;
+        text-align: center !important;
+    }
+
+    .quick-link span {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 2px !important;
+        font-size: 0.9rem !important;
+        font-weight: 600 !important;
+        text-align: left !important;
+    }
+
+    .quick-link small {
+        font-size: 0.74rem !important;
+        font-weight: 400 !important;
+        color: var(--text-muted-light) !important;
+        line-height: 1.3 !important;
+        margin: 0 !important;
+    }
+
+    /* Llamado a la acción inferior y pie */
+    .cta-section {
+        padding: 12px 0 24px !important;
+        width: 100% !important;
+    }
+
+    .cta-section .cta-button {
+        width: 100% !important;
+        justify-content: center !important;
+        min-height: 48px !important;
+    }
+
+    footer {
+        padding: 20px 10px !important;
+        text-align: center !important;
+    }
+
+    footer p {
+        font-size: 0.78rem !important;
+        line-height: 1.45 !important;
+        margin-bottom: 4px !important;
+    }
+
+    /* Ventanas Emergentes (Modales) */
+    .modal-overlay {
+        padding: 10px !important;
+    }
+
+    .modal-content,
+    #glosarioModal .modal-container,
+    .vm__dialog {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: calc(100dvh - 20px) !important;
+        max-height: calc(100dvh - 20px) !important;
+        border-radius: 18px !important;
+        display: flex !important;
+        flex-direction: column !important;
+    }
+
+    .section-modal-header,
+    .modal-header,
+    .vm__header {
+        padding: 14px 48px 12px 14px !important;
+    }
+
+    .section-modal-header h3,
+    .modal-header h2,
+    .vm__title {
+        font-size: 1.15rem !important;
+    }
+
+    .modal-close-btn,
+    #glosarioModal .modal-close,
+    .vm__close {
+        top: 8px !important;
+        right: 8px !important;
+        width: 40px !important;
+        height: 40px !important;
+    }
+
+    .modal-subsection-nav,
+    .activity-subsections,
+    .modal-tabs,
+    .vm__tabs {
+        flex-shrink: 0 !important;
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+        scrollbar-width: none !important;
+        padding: 0 4px !important;
+    }
+
+    .modal-subsection-nav::-webkit-scrollbar,
+    .activity-subsections::-webkit-scrollbar,
+    .modal-tabs::-webkit-scrollbar,
+    .vm__tabs::-webkit-scrollbar {
+        display: none !important;
+    }
+
+    .modal-subsection,
+    #glosarioModal .tab-btn,
+    .vm__tab {
+        white-space: nowrap !important;
+        flex: 0 0 auto !important;
+        padding: 10px 14px !important;
+        font-size: 0.86rem !important;
+    }
+
+    .section-modal-scroll,
+    .modal-body,
+    .vm__body {
+        padding: 16px 14px !important;
+        overflow-x: hidden !important;
+        min-height: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Examen Diagnóstico */
+    .diagnostic-panel {
+        padding: 14px !important;
+    }
+
+    .diagnostic-fields {
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
+    }
+
+    .diagnostic-fields input,
+    .diagnostic-question textarea {
+        font-size: 16px !important; /* Previene auto-zoom en iOS Safari */
+        padding: 10px 12px !important;
+    }
+
+    .diagnostic-option {
+        padding: 10px 8px !important;
+        font-size: 0.92rem !important;
+    }
+
+    .diagnostic-primary-button,
+    .diagnostic-secondary-button {
+        width: 100% !important;
+        min-height: 46px !important;
+        margin-bottom: 8px !important;
+    }
+}
+
+/* --- TELÉFONOS COMPACTOS (<= 380px) --- */
+@media (max-width: 380px) {
+    .container {
+        padding: 10px 12px !important;
+    }
+
+    .hero-section {
+        padding: 18px 10px 22px !important;
+        row-gap: 12px !important;
+    }
+
+    .hero-emblem-ipn {
+        max-height: 80px !important;
+        max-width: 85px !important;
+    }
+
+    .hero-emblem-est, .hero-emblem-esit {
+        max-height: 75px !important;
+        max-width: 85px !important;
+    }
+
+    .hero-title-ipn {
+        font-size: 1.05rem !important;
+    }
+
+    .hero-title-est, .hero-title-esit {
+        font-size: 0.88rem !important;
+    }
+
+    .hero-title-materia,
+    .hero-title-lockup h1 {
+        font-size: 1.25rem !important;
+    }
+
+    .hero-stats {
+        gap: 8px 10px !important;
+    }
+
+    .hero-stats strong {
+        font-size: 1.15rem !important;
+    }
+
+    .quick-link {
+        padding: 10px 12px !important;
+        gap: 10px !important;
+    }
+
+    .quick-link i {
+        font-size: 1rem !important;
+    }
+
+    .quick-link span {
+        font-size: 0.85rem !important;
+    }
+
+    .quick-link small {
+        font-size: 0.7rem !important;
+    }
+}

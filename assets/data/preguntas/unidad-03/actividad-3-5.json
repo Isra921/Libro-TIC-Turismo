@@ -10,7 +10,7 @@
   {
     "id": 2,
     "type": "opcion_multiple",
-    "question": "Necesitas comparar canales de venta con nombres largos, como «Agencia de viajes tradicional». ¿Qué gráfico facilita la lectura?",
+    "question": "Necesitas comparar canales de venta con nombres largos como «Agencia de viajes tradicional». ¿Qué gráfico facilita la lectura?",
     "options": ["Gráfico de barras", "Gráfico de líneas", "Gráfico circular", "Ningún gráfico"],
     "answer": "Gráfico de barras",
     "explicacion": "Las barras horizontales dejan espacio para leer categorías con nombres largos."

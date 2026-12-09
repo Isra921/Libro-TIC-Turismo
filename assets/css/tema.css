@@ -208,6 +208,16 @@ a.t-index__link:hover { background: var(--primary-soft); color: var(--text-light
   text-decoration: underline;
   text-decoration-color: color-mix(in srgb, var(--primary) 45%, transparent);
   text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.t-prose pre,
+.t-prose pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  max-width: 100%;
 }
 
 .t-prose h2 {

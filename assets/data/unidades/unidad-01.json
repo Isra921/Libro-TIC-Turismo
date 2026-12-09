@@ -12,16 +12,16 @@
     "referencia": "Salas, I. [israel salas]. (2024). Fundamentos de las TIC [Video]. YouTube."
   },
   "introduccion": [
-    "Las Tecnologías de la Información y la Comunicación (TIC) constituyen la columna vertebral de la modernización, distribución y comercialización de los servicios turísticos a nivel global.",
+    "Las tecnologías de la información y la comunicación (TIC) constituyen la columna vertebral de la modernización, distribución y comercialización de los servicios turísticos a nivel global.",
     "A lo largo de esta primera unidad temática se abordan los conceptos esenciales de las TIC, el funcionamiento de Internet y los motores de búsqueda, las dinámicas de comunicación sincrónica y asincrónica, los espacios virtuales colaborativos y las plataformas esenciales del ecosistema turístico tales como sistemas de punto de venta (POS), sistemas de distribución global (GDS) y sistemas ERP."
   ],
   "recorrido": "Explora los conceptos fundamentales de las TIC, sus principales aplicaciones de comunicación, el impacto organizativo en el ámbito laboral turístico, las herramientas digitales y los entornos de trabajo virtual y colaborativo.",
   "competencias": [
-    "Analiza los fundamentos conceptuales y evolutivos de las Tecnologías de la Información y la Comunicación.",
+    "Analiza los fundamentos conceptuales y evolutivos de las tecnologías de la información y la comunicación.",
     "Aplica herramientas y servicios de comunicación digital en entornos organizacionales y turísticos.",
     "Reconoce el impacto estratégico de las TIC en la productividad y gestión laboral turística.",
     "Identifica tecnologías especializadas en turismo: terminales POS, sistemas GDS y plataformas ERP.",
-    "Aprovecha espacios virtuales de trabajo colaborativo, comunidades virtuales y Ambientes Virtuales de Aprendizaje (AVA)."
+    "Aprovecha espacios virtuales de trabajo colaborativo, comunidades virtuales y ambientes virtuales de aprendizaje (AVA)."
   ],
   "temas": [
     {
@@ -67,7 +67,7 @@
     {
       "numero": "1.5",
       "nombre": "Tecnologías utilizadas en el turismo",
-      "sintesis": "Puntos de venta (POS), Sistemas de Distribución Global (GDS) y Planificación de Recursos Empresariales (ERP).",
+      "sintesis": "Puntos de venta (POS), sistemas de distribución global (GDS) y planificación de recursos empresariales (ERP).",
       "url": "unidades/unidad-01/temas/tema-01-05.html",
       "actividad": {
         "nombre": "Actividad de aprendizaje 1.5",
@@ -77,7 +77,7 @@
     {
       "numero": "1.6",
       "nombre": "Espacios virtuales de trabajo",
-      "sintesis": "Wikis, comunidades virtuales, Ambientes Virtuales de Aprendizaje (AVA), teoría de páginas web y herramientas en línea.",
+      "sintesis": "Wikis, comunidades virtuales, ambientes virtuales de aprendizaje (AVA), teoría de páginas web y herramientas en línea.",
       "url": "unidades/unidad-01/temas/tema-01-06.html",
       "actividad": {
         "nombre": "Actividad de aprendizaje 1.6",
