@@ -323,10 +323,10 @@ a.t-index__link:hover { background: var(--primary-soft); color: var(--text-light
 .t-card > :last-child { margin-bottom: 0; }
 .t-card--top  { border-top: 4px solid var(--tone); }
 .t-card--side { border: 0; border-left: 4px solid var(--tone); border-radius: 6px; }
-.t-card--ok   { --tone: #15803d; }
+.t-card--ok   { --tone: #7ce0a1; }
 .t-card--bad  { --tone: #dc2626; }
-.t-card--warn { --tone: #b45309; }
-.t-card--info { --tone: #2563eb; }
+.t-card--warn { --tone: #eb995a; }
+.t-card--info { --tone: #96b4f3; }
 .t-card__ejemplo { font-size: .9rem; color: var(--text-muted-light); }
 /* En columnas angostas el texto justificado abre huecos: tarjetas y listas con ícono van a la izquierda */
 .u-page .t-card p,
