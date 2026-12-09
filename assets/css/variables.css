@@ -101,6 +101,15 @@
   --title-mid: var(--blanco-puro);          /* Títulos en blanco puro para evitar destellos fluorescentes */
   --title-end: var(--blanco-puro);
 
+  /* Campos de respuesta (textarea, input, select): papel crema / amarillo claro
+     con texto verde muy oscuro. Contraste alto (> 12:1) para ver bien lo que se escribe
+     y tono cálido suave que armoniza con el verde institucional sin deslumbrar. */
+  --campo-bg: #FBF4D3;
+  --campo-bg-focus: #FFFAE3;
+  --campo-borde: #C9B978;
+  --campo-texto: #12301F;
+  --campo-placeholder: #5F6249;
+
   /* Bordes y Sombras */
   --border-color: color-mix(in srgb, var(--verde-400) 22%, transparent);
   --border-soft: color-mix(in srgb, var(--verde-400) 14%, transparent);

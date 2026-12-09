@@ -5,7 +5,7 @@
     "question": "¿Cuál es la diferencia entre comunicación sincrónica y asincrónica en medios digitales?",
     "options": [
       "En la sincrónica los participantes interactúan simultáneamente; la asincrónica posibilita la participación en diferentes momentos.",
-      "La sincrónica solo utiliza papel y la asincrónica utiliza señales de radio analógicas.",
+      "La sincrónica sólo utiliza papel y la asincrónica utiliza señales de radio analógicas.",
       "La sincrónica se realiza exclusivamente por correo postal y la asincrónica por videollamada.",
       "Son modalidades idénticas que exigen que todos los usuarios estén conectados al mismo tiempo."
     ],
@@ -81,7 +81,7 @@
     "options": [
       "Los mensajes pueden dispersarse.",
       "No permiten adjuntar archivos, imágenes, audios ni enlaces.",
-      "Solo pueden usarse durante una hora al día.",
+      "Sólo pueden usarse durante una hora al día.",
       "Impiden saber quién envió cada mensaje."
     ],
     "answer": "Los mensajes pueden dispersarse.",

@@ -6,8 +6,8 @@
     "options": [
       "El raster se compone de vectores matemáticos y el vector de píxeles.",
       "El raster está compuesto por una cuadrícula de píxeles dependiente de la resolución, mientras que el vector se define mediante formas geométricas matemáticas independientes de la escala.",
-      "Los vectores solo sirven para fotografías y los mapas de bits para logotipos.",
-      "No existe diferencia técnica, solo comercial."
+      "Los vectores sólo sirven para fotografías y los mapas de bits para logotipos.",
+      "No existe diferencia técnica, sólo comercial."
     ],
     "answer": "El raster está compuesto por una cuadrícula de píxeles dependiente de la resolución, mientras que el vector se define mediante formas geométricas matemáticas independientes de la escala.",
     "explicacion": "Las imágenes rasterizadas (JPEG, PNG) pierden nitidez al ampliarse porque se forman de píxeles fijos. Los gráficos vectoriales (SVG) se calculan mediante fórmulas matemáticas y pueden escalarse infinitamente sin perder calidad."
@@ -61,14 +61,14 @@
   {
     "id": 6,
     "type": "verdadero_falso",
-    "statement": "El montaje audiovisual en un editor de video no solo implica cortar y juntar imágenes, sino establecer relaciones de tiempo, ritmo y sonido que construyen un significado.",
+    "statement": "El montaje audiovisual en un editor de video no sólo implica cortar y juntar imágenes, sino establecer relaciones de tiempo, ritmo y sonido que construyen un significado.",
     "answer": true,
     "explicacion": "El video añade la dimensión del tiempo a la imagen. El orden, la duración de cada plano y la sincronía sonora construyen el relato del destino turístico."
   },
   {
     "id": 7,
     "type": "verdadero_falso",
-    "statement": "Un procesador de texto moderno solo sirve para almacenar caracteres de texto plano y no maneja tipografía ni diseño editorial.",
+    "statement": "Un procesador de texto moderno sólo sirve para almacenar caracteres de texto plano y no maneja tipografía ni diseño editorial.",
     "answer": false,
     "explicacion": "Es falsa. Los procesadores de texto gestionan jerarquías tipográficas, estilos de títulos, márgenes, tablas, imágenes y maquetación estructurada."
   },

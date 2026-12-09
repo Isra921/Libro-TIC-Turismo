@@ -66,7 +66,7 @@
     "type": "verdadero_falso",
     "statement": "La adopción de tecnologías digitales por sí sola garantiza el éxito de una empresa sin necesidad de capacitar a su personal ni rediseñar sus procesos.",
     "answer": false,
-    "explicacion": "La transformación digital implica revisar procesos, competencias y modelos de trabajo; además, un sistema digital solo integra la información si hay procedimientos claros para capturar y actualizar los datos."
+    "explicacion": "La transformación digital implica revisar procesos, competencias y modelos de trabajo; además, un sistema digital sólo integra la información si hay procedimientos claros para capturar y actualizar los datos."
   },
   {
     "id": 7,

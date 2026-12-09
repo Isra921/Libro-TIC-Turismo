@@ -39,7 +39,7 @@
       "Para insertar un gráfico"
     ],
     "answer": "Para limitar el análisis a una categoría o grupo de registros",
-    "explicacion": "Por ejemplo, analizar solo las reservaciones de un destino."
+    "explicacion": "Por ejemplo, analizar sólo las reservaciones de un destino."
   },
   {
     "id": 5,
@@ -107,7 +107,7 @@
     "type": "verdadero_falso",
     "statement": "La suma del campo Cantidad siempre puede interpretarse como número de pasajeros.",
     "answer": false,
-    "explicacion": "Solo puede interpretarse así si los datos representan efectivamente pasajeros."
+    "explicacion": "Sólo puede interpretarse así si los datos representan efectivamente pasajeros."
   },
   {
     "id": 12,

@@ -6,7 +6,7 @@
     "options": [
       "Los SSD emplean celdas electrónicas flash sin piezas móviles mecánicas, mientras que los HDD utilizan platos magnéticos giratorios y cabezales móviles.",
       "Los HDD son completamente electrónicos y los SSD dependen de tecnología óptica con rayo láser.",
-      "Los SSD solo funcionan conectados a la nube y los HDD no requieren alimentación eléctrica.",
+      "Los SSD sólo funcionan conectados a la nube y los HDD no requieren alimentación eléctrica.",
       "No existe ninguna diferencia técnica en velocidad ni arquitectura."
     ],
     "answer": "Los SSD emplean celdas electrónicas flash sin piezas móviles mecánicas, mientras que los HDD utilizan platos magnéticos giratorios y cabezales móviles.",
@@ -35,7 +35,7 @@
   {
     "id": 4,
     "type": "opcion_multiple",
-    "question": "¿Qué significa que la memoria RAM sea 'volátil' en contraste con los medios de almacenamiento masivo?",
+    "question": "¿Qué significa que la memoria RAM sea volátil en contraste con los medios de almacenamiento masivo?",
     "options": [
       "Que pierde la totalidad de los datos almacenados al apagarse o perder el suministro eléctrico.",
       "Que puede transferirse fácilmente en un bolsillo sin sufrir deterioro.",
@@ -107,7 +107,7 @@
     "question": "¿Cuál es una buena práctica indispensable para la nomenclatura y organización de archivos en proyectos turísticos?",
     "options": [
       "Utilizar carpetas temáticas y nombres descriptivos con fechas estandarizadas (ej. 2026-10_Guia_Xochimilco_v1.pdf).",
-      "Nombrar todos los archivos como 'documento' o 'entrega' y dejarlos sueltos en el escritorio.",
+      "Nombrar todos los archivos como documento o entrega y dejarlos sueltos en el escritorio.",
       "Guardar los archivos sin extensión para que ocupen menos espacio de almacenamiento.",
       "Modificar directamente los archivos originales sin generar nunca copias de respaldo."
     ],

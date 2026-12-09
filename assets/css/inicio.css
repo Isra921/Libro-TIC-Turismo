@@ -2251,21 +2251,35 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 3px s
     font-weight: 600;
 }
 
+/* Campos de texto: fondo crema (--campo-*) para que se distingan de la tarjeta verde
+   y lo que se escribe se lea con claridad. */
 .diagnostic-fields input,
 .diagnostic-question textarea {
     width: 100%;
-    border: 1px solid color-mix(in srgb, var(--bg-main) 28%, transparent);
+    box-sizing: border-box;
+    border: 1px solid var(--campo-borde);
     border-radius: 0.6rem;
     padding: 0.75rem;
-    color: var(--primary);
-    background: var(--surface);
+    color: var(--campo-texto);
+    caret-color: var(--campo-texto);
+    background: var(--campo-bg);
+    color-scheme: light;
     font: inherit;
+    font-weight: 400;
+}
+
+.diagnostic-fields input::placeholder,
+.diagnostic-question textarea::placeholder {
+    color: var(--campo-placeholder);
+    opacity: 1;
 }
 
 .diagnostic-fields input:focus,
 .diagnostic-question textarea:focus {
-    outline: 3px solid color-mix(in srgb, var(--surface-hover) 20%, transparent);
-    border-color: var(--secondary);
+    outline: none;
+    border-color: var(--primary);
+    background: var(--campo-bg-focus);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 40%, transparent);
 }
 
 .diagnostic-progress {

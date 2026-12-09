@@ -5,7 +5,7 @@
     "question": "¿Qué característica distingue a un sitio web de tipo Wiki?",
     "options": [
       "Permite que múltiples usuarios colaboren directamente en la creación, edición y actualización consensuada de contenidos desde el navegador.",
-      "Solo el creador original puede escribir y nadie más puede leer el texto.",
+      "Sólo el creador original puede escribir y nadie más puede leer el texto.",
       "Es una hoja de cálculo exclusiva para procesar nóminas hoteleras.",
       "Se actualiza únicamente una vez al año mediante una revista impresa."
     ],
@@ -20,7 +20,7 @@
       "Una plataforma digital estructurada (como Moodle o Classroom) para gestionar cursos, entregar recursos, realizar foros y evaluar actividades académicas.",
       "Un simulador de vuelo exclusivo para pilotos comerciales.",
       "Un router inalámbrico que se coloca en la pared del aula.",
-      "Una base de datos que solo almacena números telefónicos de agencias."
+      "Una base de datos que sólo almacena números telefónicos de agencias."
     ],
     "answer": "Una plataforma digital estructurada (como Moodle o Classroom) para gestionar cursos, entregar recursos, realizar foros y evaluar actividades académicas.",
     "explicacion": "Los AVA integran herramientas pedagógicas sincrónicas y asincrónicas que apoyan la formación escolarizada, a distancia o mixta."
@@ -106,7 +106,7 @@
     "options": [
       "La información se enriquece y mantiene vigente mediante aportaciones continuas de especialistas y miembros del equipo.",
       "Garantiza que el documento nunca vuelva a modificarse bajo ninguna circunstancia.",
-      "Reduce la legibilidad de los textos para que solo expertos puedan comprenderlos.",
+      "Reduce la legibilidad de los textos para que sólo expertos puedan comprenderlos.",
       "Evita que el texto pueda ser consultado en teléfonos móviles."
     ],
     "answer": "La información se enriquece y mantiene vigente mediante aportaciones continuas de especialistas y miembros del equipo.",

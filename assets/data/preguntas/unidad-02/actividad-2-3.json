@@ -61,7 +61,7 @@
   {
     "id": 6,
     "type": "opcion_multiple",
-    "question": "¿Por qué es obligatorio incluir texto alternativo (atributo 'alt') en las imágenes de una página turística?",
+    "question": "¿Por qué es obligatorio incluir texto alternativo (atributo alt) en las imágenes de una página turística?",
     "options": [
       "Para que los lectores de pantalla describan la imagen a personas con discapacidad visual y garantizar accesibilidad universal.",
       "Para duplicar automáticamente el tamaño de la imagen en pantalla.",

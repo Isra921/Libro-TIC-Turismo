@@ -5,7 +5,7 @@
     "question": "¿Cuál es la diferencia técnica fundamental entre Internet y la World Wide Web (WWW)?",
     "options": [
       "Internet es la infraestructura física global de redes y dispositivos interconectados (TCP/IP), mientras que la WWW es un sistema de información en hipertexto que opera sobre dicha red.",
-      "Internet solo transmite correos electrónicos y la WWW transmite llamadas telefónicas analógicas.",
+      "Internet sólo transmite correos electrónicos y la WWW transmite llamadas telefónicas analógicas.",
       "La WWW es la red física de servidores y cables submarinos, e Internet es una marca comercial de navegadores.",
       "Son exactamente lo mismo y no existe ninguna distinción técnica entre ellos."
     ],
@@ -45,7 +45,7 @@
     "options": [
       "El metabuscador no posee base de datos propia, sino que consulta y consolida resultados de múltiples motores de búsqueda externos simultáneamente.",
       "El motor de búsqueda no utiliza internet y el metabuscador sí.",
-      "El metabuscador solo funciona en teléfonos celulares y los motores en computadoras.",
+      "El metabuscador sólo funciona en teléfonos celulares y los motores en computadoras.",
       "El motor de búsqueda borra las páginas web que encuentra."
     ],
     "answer": "El metabuscador no posee base de datos propia, sino que consulta y consolida resultados de múltiples motores de búsqueda externos simultáneamente.",

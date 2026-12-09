@@ -7,7 +7,7 @@
       "Un dato es un elemento primario y aislado (como el número '25'), mientras que la información es el conjunto de datos procesados con contexto y significado (como '25 habitaciones reservadas en Cancún').",
       "El dato es un reporte gráfico final y la información es el cable de red de la computadora.",
       "No existe diferencia, en hojas de cálculo ambos conceptos son matemáticamente idénticos.",
-      "El dato siempre es alfanumérico y la información solo puede contener números decimales."
+      "El dato siempre es alfanumérico y la información sólo puede contener números decimales."
     ],
     "answer": "Un dato es un elemento primario y aislado (como el número '25'), mientras que la información es el conjunto de datos procesados con contexto y significado (como '25 habitaciones reservadas en Cancún').",
     "explicacion": "Los datos constituyen la materia prima sin procesar. Al contextualizarlos, ordenarlos y estructurarlos se transforman en información útil para la toma de decisiones."

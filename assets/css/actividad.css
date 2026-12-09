@@ -518,6 +518,53 @@ a.a-side-item:hover { background: var(--primary-soft); color: var(--text-light);
   .a-pager__prev, .t-pager__prev { justify-content: center; }
 }
 
+/* ---------- Campos de respuesta de las actividades finales ----------
+   Cuadros de texto abiertos (textarea) y listas desplegables (select):
+   fondo crema (amarillo claro) con texto verde oscuro, para que lo escrito se lea bien.
+   Los tonos viven en variables.css (--campo-*). */
+.u-textarea,
+.u-input,
+.u-select {
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid var(--campo-borde);
+  border-radius: var(--radius-sm, 6px);
+  background-color: var(--campo-bg);
+  color: var(--campo-texto);
+  caret-color: var(--campo-texto);
+  color-scheme: light;
+  font: inherit;
+  line-height: 1.5;
+  transition: border-color .2s ease, background-color .2s ease, box-shadow .2s ease;
+}
+textarea.u-textarea,
+textarea.u-input {
+  display: block;
+  width: 100%;
+  min-height: 5.5rem;
+  resize: vertical;
+}
+.u-select { cursor: pointer; }
+.u-textarea::placeholder,
+.u-input::placeholder {
+  color: var(--campo-placeholder);
+  opacity: 1;
+}
+.u-textarea:focus,
+.u-input:focus,
+.u-select:focus {
+  outline: none;
+  border-color: var(--primary);
+  background-color: var(--campo-bg-focus);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 40%, transparent);
+}
+.u-textarea:disabled,
+.u-input:disabled,
+.u-select:disabled {
+  opacity: .75;
+  cursor: not-allowed;
+}
+
 /* Navegación inferior unificada */
 .t-pager, .a-pager {
   display: flex;
