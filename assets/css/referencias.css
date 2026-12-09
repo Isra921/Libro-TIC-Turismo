@@ -260,6 +260,23 @@
   font-style: italic;
 }
 
+.r-card__citation a.r-citation-link {
+  color: var(--primary);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--primary) 55%, transparent);
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.r-card__citation a.r-citation-link:hover,
+.r-card__citation a.r-citation-link:focus-visible {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+}
+
 .r-card__desc {
   margin: 0;
   font-size: 0.85rem;

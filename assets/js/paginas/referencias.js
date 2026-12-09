@@ -67,6 +67,16 @@
             });
         }
 
+        // Enlazar automáticamente URLs en texto plano dentro de citas (respaldo dinámico)
+        document.querySelectorAll('.r-card__citation').forEach(cit => {
+            if (cit.querySelector('a')) return;
+            cit.innerHTML = cit.innerHTML.replace(/(https?:\/\/[^\s<"]+)/g, (match) => {
+                const clean = match.replace(/[.,;)]+$/, '');
+                const suffix = match.slice(clean.length);
+                return `<a class="r-citation-link" href="${clean}" target="_blank" rel="noopener noreferrer">${clean}</a>${suffix}`;
+            });
+        });
+
         // Manejador de copiado de cita APA
         document.querySelectorAll('.r-btn-copy').forEach(btn => {
             btn.addEventListener('click', async () => {
