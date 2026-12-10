@@ -18,10 +18,10 @@
       "enunciado": "¿Qué significan las siglas TIC y cuál es su rol esencial en el sector turístico?",
       "obligatoria": true,
       "opciones": [
-        { "id": "a", "texto": "Técnicas de Información Contable, útiles solo para arqueos de caja en hoteles." },
+        { "id": "a", "texto": "Técnicas de información contable, útiles solo para arqueos de caja en hoteles." },
         { "id": "b", "texto": "Tecnologías de la información y la comunicación, que facilitan la gestión, distribución y comercialización de servicios turísticos." },
-        { "id": "c", "texto": "Transportación Internacional y Comercial, referida exclusivamente a aerolíneas." },
-        { "id": "d", "texto": "Tratamiento de Imágenes Computarizadas para folletos impresos." }
+        { "id": "c", "texto": "Transportación internacional y comercial, referida exclusivamente a aerolíneas." },
+        { "id": "d", "texto": "Tratamiento de imágenes computarizadas para folletos impresos." }
       ],
       "respuestaCorrecta": "b"
     },
@@ -85,7 +85,7 @@
       "id": "diag-tic-06",
       "numero": 6,
       "tipo": "opcion-multiple",
-      "enunciado": "¿Cuál es la principal ventaja del almacenamiento en la nube (Cloud Storage) para una empresa turística?",
+      "enunciado": "¿Cuál es la principal ventaja del almacenamiento en la nube (cloud storage) para una empresa turística?",
       "obligatoria": true,
       "opciones": [
         { "id": "a", "texto": "Acceso remoto y sincronizado a los archivos desde cualquier dispositivo con conexión a Internet, con respaldos automáticos." },

@@ -1,5 +1,5 @@
 {
-  "titulo": "Autores y Colaboradores",
+  "titulo": "Autores y colaboradores",
   "boton_cerrar": "Cerrar ventana",
   "etiquetas": {
     "semblanza": "Semblanza",
@@ -10,7 +10,7 @@
     {
       "id": "docentes",
       "pestana": "Autores",
-      "titulo": "Autores Académicos",
+      "titulo": "Autores académicos",
       "descripcion": "Docentes e investigadores del Instituto Politécnico Nacional responsables de la autoría académica del polilibro.",
       "tipo": "docente",
       "personas": [
@@ -23,8 +23,8 @@
             "Doctora en ciencias de la educación y Metodología de las ciencias del aprendizaje, es docente de la unidad de aprendizaje TIC aplicadas para el turismo en la Escuela Superior de Turismo del Instituto Politécnico Nacional, Doctora en Educación, Maestría en Administración de Tecnologías de la Información, Maestría en Docencia y Desarrollo de Competencias, Maestría en Educación y Contador Público, egresada de ESCA-IPN."
           ],
           "areas": [
-            "Neurociencia de la Educación y Redes Neuronales",
-            "Metodología de la Investigación",
+            "Neurociencia de la educación y redes neuronales",
+            "Metodología de la investigación",
             "Educación en línea con plataformas virtuales"
           ]
         },
@@ -40,8 +40,8 @@
             "Cómputo de alto desempeño",
             "Computer security",
             "Aplicaciones para comunicaciones en red",
-            "Inteligencia Artificial Aplicada a la Solución de Problemas",
-            "Internet de las Cosas e Inteligencia Artificial"
+            "Inteligencia artificial aplicada a la solución de problemas",
+            "Internet de las cosas e inteligencia artificial"
           ]
         },
         {
@@ -54,7 +54,7 @@
           ],
           "areas": [
             "Sistemas distribuidos",
-            "Administración de Redes",
+            "Administración de redes",
             "Cómputo en la nube",
             "Inteligencia artificial",
             "Administración de redes y las tecnologías web"
@@ -65,8 +65,8 @@
     {
       "id": "colaboradores",
       "pestana": "Colaboradores",
-      "titulo": "Equipo de Desarrollo y Maquetación",
-      "descripcion": "Estudiantes y desarrolladores participantes en la maquetación y desarrollo del Polilibro Académico.",
+      "titulo": "Equipo de desarrollo y maquetación",
+      "descripcion": "Estudiantes y desarrolladores participantes en la maquetación y desarrollo del polilibro académico.",
       "tipo": "colaborador",
       "personas": [
         {
