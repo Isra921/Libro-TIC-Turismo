@@ -54,7 +54,7 @@
   {
     "id": 5,
     "type": "verdadero_falso",
-    "statement": "Metabuscadores de viajes como Trivago, Skyscanner o Kayak permiten al usuario comparar tarifas de vuelos y hoteles de diversos proveedores en un solo lugar.",
+    "statement": "Metabuscadores de viajes como Trivago, Skyscanner o Kayak permiten al usuario comparar tarifas de vuelos y hoteles de diversos proveedores en un sólo lugar.",
     "answer": true,
     "explicacion": "Reúnen la oferta de múltiples agencias online (OTA) y aerolíneas, facilitando comparar precios y disponibilidad de forma ágil."
   },

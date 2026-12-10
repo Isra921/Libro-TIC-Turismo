@@ -136,7 +136,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <i class="fas fa-shield-halved fa-2x"></i>
           <div>
             <strong>¡Excelente selección ingenieril! (Método PEPS / FIFO)</strong><br>
-            Al consumir primero los 200 kg del <em>Lote 1 (Azul Marino)</em> que tenían solo 15 días de vida útil remanente y completar con 150 kg del <em>Lote 2</em>, se logró:<br>
+            Al consumir primero los 200 kg del <em>Lote 1 (Azul Marino)</em> que tenían sólo 15 días de vida útil remanente y completar con 150 kg del <em>Lote 2</em>, se logró:<br>
             • Cero merma por descomposición química o apelmazamiento.<br>
             • Costo de despacho asignado a producción: (200 kg × $120) + (150 kg × $140) = <strong>$45,000 MXN</strong>.<br>
             • Cumplimiento con auditorías de calidad textil y trazabilidad de lotes.

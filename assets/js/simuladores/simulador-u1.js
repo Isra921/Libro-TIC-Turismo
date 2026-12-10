@@ -255,7 +255,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <i class="fas fa-triangle-exclamation fa-2x"></i>
           <div>
             <strong>Discrepancia en la auditoría de indicadores:</strong><br>
-            ${!otifOk ? '• <em>OTIF:</em> Recuerda que una orden solo cuenta si la entrega fue "A tiempo" = Sí Y "Completa" = Sí (cuenta cuántas de las 10 filas cumplen ambos criterios).<br>' : '• <em>OTIF:</em> Correcto.<br>'}
+            ${!otifOk ? '• <em>OTIF:</em> Recuerda que una orden sólo cuenta si la entrega fue "A tiempo" = Sí Y "Completa" = Sí (cuenta cuántas de las 10 filas cumplen ambos criterios).<br>' : '• <em>OTIF:</em> Correcto.<br>'}
             ${!fillOk ? '• <em>Fill Rate:</em> Suma la columna de piezas entregadas y divídela entre la suma de piezas pedidas × 100.<br>' : '• <em>Fill Rate:</em> Correcto.<br>'}
             ${!leadOk ? '• <em>Lead Time:</em> Suma los días de ciclo real de los 10 pedidos y divide entre 10.<br>' : '• <em>Lead Time:</em> Correcto.<br>'}
           </div>

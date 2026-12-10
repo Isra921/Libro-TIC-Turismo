@@ -18,7 +18,7 @@
       "enunciado": "¿Qué significan las siglas TIC y cuál es su rol esencial en el sector turístico?",
       "obligatoria": true,
       "opciones": [
-        { "id": "a", "texto": "Técnicas de información contable, útiles solo para arqueos de caja en hoteles." },
+        { "id": "a", "texto": "Técnicas de información contable, útiles sólo para arqueos de caja en hoteles." },
         { "id": "b", "texto": "Tecnologías de la información y la comunicación, que facilitan la gestión, distribución y comercialización de servicios turísticos." },
         { "id": "c", "texto": "Transportación internacional y comercial, referida exclusivamente a aerolíneas." },
         { "id": "d", "texto": "Tratamiento de imágenes computarizadas para folletos impresos." }
@@ -91,7 +91,7 @@
         { "id": "a", "texto": "Acceso remoto y sincronizado a los archivos desde cualquier dispositivo con conexión a Internet, con respaldos automáticos." },
         { "id": "b", "texto": "Que no requiere electricidad ni ningún tipo de conexión a la red." },
         { "id": "c", "texto": "Que sustituye la necesidad de contar con personal capacitado en turismo." },
-        { "id": "d", "texto": "Que solo permite almacenar texto sin formato." }
+        { "id": "d", "texto": "Que sólo permite almacenar texto sin formato." }
       ],
       "respuestaCorrecta": "a"
     },

@@ -127,7 +127,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <i class="fas fa-info-circle fa-2x"></i>
             <div>
               <strong>Ruta muy ajustada (24 días de 30 posibles)</strong><br>
-              Aunque el flete es el más económico ($4,600 USD), tiene un colchón de solo 6 días ante contingencias portuarias o aduaneras. Activa la casilla de contingencia climática para ver el riesgo real.
+              Aunque el flete es el más económico ($4,600 USD), tiene un colchón de sólo 6 días ante contingencias portuarias o aduaneras. Activa la casilla de contingencia climática para ver el riesgo real.
             </div>
           `;
         }
@@ -137,7 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <i class="fas fa-plane-slash fa-2x"></i>
           <div>
             <strong>Sobrecosto No Justificado: Aéreo Express ($24,500 USD)</strong><br>
-            Aunque llega en 4 días, representa más de $3.06 USD por prenda únicamente en flete, erosionando el 65% del margen de utilidad de la exportación. Solo debe utilizarse en emergencias extremas.
+            Aunque llega en 4 días, representa más de $3.06 USD por prenda únicamente en flete, erosionando el 65% del margen de utilidad de la exportación. Sólo debe utilizarse en emergencias extremas.
           </div>
         `;
       }
