@@ -16,7 +16,7 @@
       "terminos": [
         {
           "termino": "Acceso a Internet",
-          "definicion": "Forma o medio mediante el que nos conectamos a la red de comunicación “internet” gracias a equipos que permiten la conexión y acceso (ordenador personal, portátil, PDA, tablet, teléfono móvil, etc.)."
+          "definicion": "Forma o medio mediante el que nos conectamos a la red de comunicación “internet” gracias a equipos que permiten la conexión y acceso (ordenador personal, portátil, PDA y tablet)."
         },
         {
           "termino": "Autenticación multifactor",
@@ -64,7 +64,7 @@
         },
         {
           "termino": "Correo electrónico (e-mail)",
-          "definicion": "Servicio de uso de internet, aplicaciones online de webmail (Gmail, Hotmail, Yahoo, etc.) o aplicaciones instaladas en ordenadores (Microsoft Outlook Express, Microsoft Outlook, Netscape Mail, etc.) que permiten a los usuarios intercambiar mensajes o comunicarse de forma escrita."
+          "definicion": "Servicio de uso de internet, aplicaciones online de webmail (Gmail, Hotmail y Yahoo) o aplicaciones instaladas en ordenadores (Microsoft Outlook Express, Microsoft Outlook y Netscape Mail) que permiten a los usuarios intercambiar mensajes o comunicarse de forma escrita."
         },
         {
           "termino": "Ejecutar",
